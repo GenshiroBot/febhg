@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo Tailwind Templates</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-zinc-950 text-zinc-100 p-6">
+  <div class="max-w-5xl mx-auto">
+    <h1 class="text-2xl font-extrabold">Demo: Card + Grid + Button</h1>
+    <p class="text-zinc-400 mt-2">Ini tampilan real dari 3 template yang kamu sebut.</p>
+
+    <!-- Button demo -->
+    <section class="mt-8">
+      <h2 class="font-bold text-lg">1) Template Button</h2>
+      <p class="text-zinc-400 text-sm mt-1">Hover-in ya biar keliatan efeknya.</p>
+
+      <div class="mt-4 flex flex-wrap gap-3">
+        <a href="#"
+          class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+          Tombol Utama
+        </a>
+
+        <button
+          class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+          Tombol Kedua
+        </button>
+      </div>
+    </section>
+
+    <!-- Card demo -->
+    <section class="mt-10">
+      <h2 class="font-bold text-lg">2) Template Card</h2>
+      <div class="mt-4 rounded-3xl border border-white/10 bg-white/5 p-6">
+        <p class="text-zinc-400 text-sm">Ini card.</p>
+        <h3 class="text-xl font-extrabold mt-2">Judul Card</h3>
+        <p class="text-zinc-300 mt-2 leading-relaxed">
+          Isi card biasanya: deskripsi, list, tombol, atau apapun. Yang bikin “mahal” itu
+          border tipis + background transparan + radius gede.
+        </p>
+
+        <div class="mt-4 flex gap-3">
+          <a href="#"
+            class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+            Action
+          </a>
+          <a href="#" class="text-zinc-300 hover:text-white transition mt-3">
+            Link biasa →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid demo -->
+    <section class="mt-10">
+      <h2 class="font-bold text-lg">3) Template Grid</h2>
+      <p class="text-zinc-400 text-sm mt-1">
+        Di HP jadi 1 kolom, di layar md ke atas jadi 3 kolom.
+      </p>
+
+      <div class="mt-4 grid gap-4 md:grid-cols-3">
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-zinc-400 text-sm">Card 1</p>
+          <h3 class="font-extrabold mt-2">Project A</h3>
+          <p class="text-zinc-300 mt-2 text-sm leading-relaxed">
+            Deskripsi singkat project.
+          </p>
+          <div class="mt-4">
+            <a class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition inline-block"
+              href="#">
+              Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-zinc-400 text-sm">Card 2</p>
+          <h3 class="font-extrabold mt-2">Project B</h3>
+          <p class="text-zinc-300 mt-2 text-sm leading-relaxed">
+            Deskripsi singkat project.
+          </p>
+          <div class="mt-4">
+            <a class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition inline-block"
+              href="#">
+              Demo
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <p class="text-zinc-400 text-sm">Card 3</p>
+          <h3 class="font-extrabold mt-2">Project C</h3>
+          <p class="text-zinc-300 mt-2 text-sm leading-relaxed">
+            Deskripsi singkat project.
+          </p>
+          <div class="mt-4">
+            <a class="rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition inline-block"
+              href="#">
+              Demo
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bonus: 3 template jadi 1 section -->
+    <section class="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6">
+      <h2 class="text-xl font-extrabold">Bonus: Card + Grid + Button disatuin</h2>
+      <p class="text-zinc-300 mt-2">
+        Ini yang biasanya kamu pakai buat section “Projects” atau “Services”.
+      </p>
+      <div class="mt-4 grid gap-4 md:grid-cols-3">
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-extrabold">Service 1</h3>
+          <p class="text-zinc-300 mt-2 text-sm">Deskripsi singkat.</p>
+          <a href="#"
+            class="mt-4 inline-block rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+            Pilih
+          </a>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-extrabold">Service 2</h3>
+          <p class="text-zinc-300 mt-2 text-sm">Deskripsi singkat.</p>
+          <a href="#"
+            class="mt-4 inline-block rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+            Pilih
+          </a>
+        </div>
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-extrabold">Service 3</h3>
+          <p class="text-zinc-300 mt-2 text-sm">Deskripsi singkat.</p>
+          <a href="#"
+            class="mt-4 inline-block rounded-2xl border border-white/10 bg-white/5 px-5 py-3 font-extrabold hover:bg-white/10 transition">
+            Pilih
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
